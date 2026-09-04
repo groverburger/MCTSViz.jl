@@ -196,14 +196,13 @@ Q-values come from the recorded MCTS tree. Construct the policy with
 """
 function mcts_viz(
     mdp,
-    mcts_policy;
+    mcts_tree;
     keep_state::Bool = true,
     expand_levels::Int = 2,
     live_reload::Bool = true,
     live_reload_interval::Real = 0.1,
 )
-    mcts_tree = mcts_policy.tree
-    isempty(mcts_tree.s_labels) && throw(ArgumentError("mcts_policy.tree has no states to visualize"))
+    isempty(mcts_tree.s_labels) && throw(ArgumentError("tree has no states to visualize"))
     app = MirageApp("MCTSViz"; width = 1200, height = 800)
     camera = Camera([0.0, 0.0], false, 1.0)
     settings = keep_state ? persisted_settings[] : VizSettings()
