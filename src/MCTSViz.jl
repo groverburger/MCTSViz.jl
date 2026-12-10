@@ -1,7 +1,6 @@
 module MCTSViz
 
 using CImGui
-using Revise
 using Mirage
 using POMDPs
 using MCTS

@@ -9,7 +9,6 @@ MCTS = "e12ccd36-dcad-5f33-8774-9175229e7b33"
 Mirage = "e54eaeca-a684-404c-9867-c26beaca1479"
 POMDPTools = "7588e00f-9cae-40de-98dc-e0c70c48cdd7"
 POMDPs = "a93abf59-7444-517b-a68a-c42f96afdd7d"
-Revise = "295af30f-e4ad-537b-8983-00126c2a3abe"
 
 [compat]
 CImGui = "6.2.1"
@@ -17,4 +16,3 @@ MCTS = "0.5.7"
 Mirage = "0.1.0"
 POMDPTools = "1.1.0"
 POMDPs = "1.0.0"
-Revise = "3.11.0"
